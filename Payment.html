@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Electromart</title>
+    <link rel="shortcut icon" href="/Pictures/logo3.png" type="image/x-icon" />
+    <link rel="stylesheet" href="/CSS/Payment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">    
+    
+</head>
+<body>
+    
+ <!-- Header -->
+ <header id="header" class="header">
+    <div class="navigation">
+      <div class="container">
+        <nav class="nav">
+          <div class="nav__sidebar">
+            <i class="fa fa-bars"></i>
+          </div>
+
+          <img class="logo" src="/Images/logo.jpg" alt="logo" style="height: 70px;" />
+          <div class="nav__menu">
+            <div class="menu__top">
+              <span class="nav__category">ELECTROMART</span>
+              <a href="#" class="close__toggle">
+
+            <i class="fa fa-bars" style="color: rgb(255, 255, 255);"></i>
+              </a>
+            </div>
+            <ul class="nav__list">
+              <li class="nav__item">
+                <b><a href="/HTML/INDEX.HTML">HOME</a></b>
+              </li>
+              <li class="nav__item">
+                <b><a href="/HTML/Category.html" >PRODUCTS</a></b>
+              </li>
+              <li class="nav__item">
+                <b><a href="/HTML/about.html" >ABOUT</a></b>
+              </li>
+              <li class="nav__item">
+                <b><a href="/HTML/favourite.html" >WISHLIST</a></b>
+              </li>
+              <li class="nav__item">
+                <b><a href="/HTML/faq.html" >FAQ</a></b>
+              </li>
+            </ul>
+          </div>
+
+          <div class="nav__icons">
+            <a href="#" class="icon__item" id="search-btn">
+              <i class="fa fa-search"></i>
+            </a>
+
+            <a href="#" class="icon__item" id="cart-btn">
+              <i class="fa fa-shopping-cart" ></i>
+              <span id="cart__total">3</span>
+            </a>
+
+            <div class="profile-icon">
+              <a href="#" class="icon__item" id="login-btn">
+                <i class="fa fa-user"></i> </a>
+              <div class="dropdown-profile">
+                <div class="profile-card">
+                  <div class="profile-picture">
+                    <img src="/Images/Profile.jpg" alt="Profile Picture">
+                  </div>
+                  <div class="profile-name">
+                    <h2>John Leo</h2>
+                  </div>
+                  <div class="profile-info">
+                    <p><span><b>Email:</b> johnleo@example.com</span><i class="fas fa-envelope"></i></p>
+                    <p><span><b>Phone:</b> 123-456-7890</span><i class="fas fa-phone"></i></p>
+                    <p><span><b>Date of Birth:</b> 05/06/2004</span><i class="fas fa-birthday-cake"></i></p>
+                  </div>
+                  <div class="button-container">
+                    <button class="edit-profile">Edit Profile</button>
+                    <button class="logout-button">Logout</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <div class="payment-container">
+        <h1 class="payment-title">Payment</h1>
+        <p class="payment-subtitle">Choose Payment Options</p>
+        <div class="payment-options">
+          <button type="button" class="payment-option credit-card" id="1" style="margin-right: 10px;">
+            <i class="fa-regular fa-credit-card"></i>
+            <span class="payment-description">Credit Card</span>
+          </button>
+          <button type="button" class="payment-option upi" id="2" style="margin-right: 10px;">
+            <i class="fa-brands fa-paypal"></i>
+            <span class="payment-description">UPI</span>
+          </button>
+          <button type="button" class="payment-option netbanking" id="3" style="margin-right: 10px;">
+            <i class="fa-solid fa-building-columns"></i>
+            <span class="payment-description">Net Banking</span>
+          </button>
+          <button type="button" class="payment-option EMI" id="4">
+            <i class="fa-solid fa-handshake"></i>
+            <span class="payment-description">EMI</span>
+          </button>
+        </div>
+        <div class="payment-form">
+
+            <div  class="credit-card-content" id="1">
+                <form class="credit-card-form">
+                    <div>
+                    <h2 class="heading" >Credit Card Information</h2>
+                    </div>
+                     <div class="row">
+                        <div class="col">
+                            <h3 class="title">Personal Details</h3>
+                            <div class="inputBox">
+                                <span>full name :</span>
+                                <input type="text" placeholder="john deo">
+                            </div>
+                            <div class="inputBox">
+                                <span>email :</span>
+                                <input type="email" placeholder="example@example.com">
+                            </div>
+                            <div class="inputBox">
+                                <span>address :</span>
+                                <input type="text" placeholder="room - street - locality">
+                            </div>
+                            <div class="inputBox">
+                                <span>city :</span>
+                                <input type="text" placeholder="mumbai">
+                            </div>
+                            <div class="flex">
+                                <div class="inputBox">
+                                    <span>state :</span>
+                                    <input type="text" placeholder="india">
+                                </div>
+                                <div class="inputBox">
+                                    <span>zip code :</span>
+                                    <input type="text" placeholder="123 456">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <h3 class="title">Billing Details</h3>
+                            <div class="inputBox">
+                                <span>cards accepted :</span>
+                                <img class="creditcard-image1" src="/Pictures/img1.jpg" alt="img1.png">        
+                            </div>
+                            <div class="inputBox">
+                                <span>name on card :</span>
+                                <input type="text" placeholder="mr. john deo">
+                            </div>
+                            <div class="inputBox">
+                                <span>credit card number :</span>
+                                <input type="number" placeholder="1111-2222-3333-4444">
+                            </div>
+                            <div class="inputBox">
+                                <span>exp month :</span>
+                                <input type="text" placeholder="january">
+                            </div>
+                            <div class="flex">
+                                <div class="inputBox">
+                                    <span>exp year :</span>
+                                    <input type="number" placeholder="2022">
+                                </div>
+                                <div class="inputBox">
+                                    <span>CVV :</span>
+                                    <input type="text" placeholder="1234">
+                                </div>
+                            </div>
+                        </div>
+                    </div>  
+                    <input type="submit" value="proceed to checkout" class="submit-btn">
+                    </form>
+            </div>
+            <div class="upi-content" id="2">
+               
+                <form class="credit-card-form">
+                    <div>
+                    <h2 class="heading" >UPI Information</h2>
+                    </div>
+                     <div class="row">
+                        <div class="col">
+                            <h3 class="title">Personal Details</h3>
+                            <div class="inputBox">
+                                <span>full name :</span>
+                                <input type="text" placeholder="john deo">
+                            </div>
+                            <div class="inputBox">
+                                <span>email :</span>
+                                <input type="email" placeholder="example@example.com">
+                            </div>
+                            <div class="inputBox">
+                                <span>address :</span>
+                                <input type="text" placeholder="room - street - locality">
+                            </div>
+                            <div class="inputBox">
+                                <span>city :</span>
+                                <input type="text" placeholder="mumbai">
+                            </div>
+                            <div class="flex">
+                                <div class="inputBox">
+                                    <span>state :</span>
+                                    <input type="text" placeholder="india">
+                                </div>
+                                <div class="inputBox">
+                                    <span>zip code :</span>
+                                    <input type="text" placeholder="123 456">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <h3 class="title">Billing Details</h3>
+                           <div class="inputBox">
+                                 <span>UPI Options :</span>
+                                 <img class="upi-image1" src="/Pictures/img2.png.jpg" alt="img2.png">
+                           </div>
+                            <div class="inputBox">
+                                <span>Enter UPI ID:</span>
+                                <input type="text" placeholder="john@001upi">
+                            </div>
+                            <br>OR
+                            <div class="inputBox">
+                                <span>Scan QR Code:</span>
+                                <img class="upi-image2" src="/Pictures/img3.png.jpg" alt="img3.png">
+                            </div>
+                            </div>
+                        </div>
+                    <input type="submit" value="proceed to checkout" class="submit-btn">
+            
+                    </form>
+            </div>
+            <div class="netbanking-content" id="3">
+                <form class="credit-card-form">
+                    <div>
+                    <h2 class="heading" >Net Banking Information</h2>
+                    </div>
+                     <div class="row">
+                        <div class="col">
+                            <h3 class="title">Personal Details</h3>
+                            <div class="inputBox">
+                                <span>full name :</span>
+                                <input type="text" placeholder="john deo">
+                            </div>
+                            <div class="inputBox">
+                                <span>email :</span>
+                                <input type="email" placeholder="example@example.com">
+                            </div>
+                            <div class="inputBox">
+                                <span>address :</span>
+                                <input type="text" placeholder="room - street - locality">
+                            </div>
+                            <div class="inputBox">
+                                <span>city :</span>
+                                <input type="text" placeholder="mumbai">
+                            </div>
+                            <div class="flex">
+                                <div class="inputBox">
+                                    <span>state :</span>
+                                    <input type="text" placeholder="india">
+                                </div>
+                                <div class="inputBox">
+                                    <span>zip code :</span>
+                                    <input type="text" placeholder="123 456">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <h3 class="title">Billing Details</h3>
+                            <div class="inputBox">
+                                <span>cards accepted :</span>
+                                <img class="netban-image1" src="/Pictures/img4.png.jpg" alt="img4.png">
+                            </div>
+                            <div class="inputBox">
+                                <span>Choose Your Bank:</span>
+                                <select>
+                                  <option value="SBI" selected>SBI</option>
+                                  <option value="ICICI">ICICI</option>
+                                  <option value="HDFC">HDFC</option>
+                                  <option value="AXIS">AXIS</option>
+                               </select>
+                            </div>
+                            <div class="inputBox">
+                                <span>IFSC Code:</span>
+                                <input type="number" placeholder="1111-2222-3333-4444">
+                            </div>
+                            <div class="inputBox">
+                                <span>Account No.</span>
+                                <input type="text" placeholder="1111-2222-3333-4444">
+                            </div>
+                            </div>
+                        </div>
+                    <input type="submit" value="proceed to checkout" class="submit-btn">
+            
+                    </form>
+            </div>
+            <div class="EMI-content" id="4">
+                <form class="credit-card-form">
+                    <div>
+                    <h2 class="heading" >EMI</h2>
+                    </div>
+                     <div class="row">
+                        <div class="col">
+                            <h3 class="title">Personal Details</h3>
+                            <div class="inputBox">
+                                <span>full name :</span>
+                                <input type="text" placeholder="john deo">
+                            </div>
+                            <div class="inputBox">
+                                <span>email :</span>
+                                <input type="email" placeholder="example@example.com">
+                            </div>
+                            <div class="inputBox">
+                                <span>address :</span>
+                                <input type="text" placeholder="room - street - locality">
+                            </div>
+                            <div class="inputBox">
+                                <span>city :</span>
+                                <input type="text" placeholder="mumbai">
+                            </div>
+                            <div class="flex">
+                                <div class="inputBox">
+                                    <span>state :</span>
+                                    <input type="text" placeholder="india">
+                                </div>
+                                <div class="inputBox">
+                                    <span>zip code :</span>
+                                    <input type="text" placeholder="123 456">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <h3 class="title">Billing Details</h3>
+                            <div class="inputBox">
+                            <i class="fa-solid fa-circle-exclamation"></i>
+                                Pay in easy monthly installments
+                                <img class="emi-img" src="/Pictures/img5.png.jpg" alt="img5.png">
+                            </div>
+                            <div class="inputBox">
+                                <span>name on card :</span>
+                                <input type="text" placeholder="mr. john deo">
+                            </div>
+                            <div class="inputBox">
+                                <span> card number :</span>
+                                <input type="number" placeholder="1111-2222-3333-4444">
+                            </div>
+                          
+                            <div class="flex">
+                                <div class="inputBox">
+                                    <span>exp Month :</span>
+                                    <input type="number" placeholder="01">
+                                </div>
+                                <div class="inputBox">
+                                    <span>exp year :</span>
+                                    <input type="text" placeholder="2025">
+                                </div>
+                            </div><BR>
+                           <label>
+                                 <input type="checkbox" id="terms-checkbox"> 
+                                 I agree to the 
+                                 <a href="#">Terms and Conditions</a>
+                           </label>
+                    </div>
+                    <input type="submit" value="proceed to checkout" class="submit-btn">
+            
+                    </form>
+            </div>
+
+        </div>
+        <script src="/JS/Payment.js"></script>
+        <script src="/JS/SideBar.js"></script>
+    </body>
+    </html>
